@@ -1,0 +1,14 @@
+{
+  "name": "Octopus",
+  "id": "1364110243223652066",
+  "api": "1.0.0",
+  "main": "plugin.mjs",
+  "capabilities": [],
+  "enableProposedApi": false,
+  "editorType": ["figma"],
+  "networkAccess": {
+    "allowedDomains": ["https://share.octopus.do", "https://static.octopus.do", "https://octopus.do"]
+  },
+  "documentAccess": "dynamic-page",
+  "ui": "ui.html"
+}
